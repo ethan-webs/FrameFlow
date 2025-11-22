@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrameFlow - Relive Your Best Moments. Every Day.</title>
+    <meta name="description" content="FrameFlow digital photo frame - Display your memories in stunning HD quality with smart features and cloud sync.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">
+                        <i class="fas fa-tv me-2"></i>HD Display
+                    </span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span class="top-bar-text">
+                        <i class="fas fa-mobile-alt me-2"></i>Companion App
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">
+                        <img src="logo.svg" alt="FrameFlow Logo" class="logo">
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#features">Features</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#app">App</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#specs">Specs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#buy">Buy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Relive Your Best Moments. Every Day.</h1>
+                    <p class="hero-subtitle">Transform any space into a gallery of your favorite memories with FrameFlow's stunning digital photo frame.</p>
+                    <button class="btn btn-primary btn-lg hero-btn" onclick="scrollToSection('buy')">
+                        Shop Now
+                        <i class="fas fa-arrow-right ms-2"></i>
+                    </button>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                             alt="FrameFlow digital photo frame in modern living room" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Smart Features</h2>
+                    <p class="section-subtitle">Everything you need to showcase your memories beautifully</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <h3>Cloud Sync</h3>
+                        <p>Automatically sync your photos from Google Photos, iCloud, and other cloud services. Your memories are always up to date.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-hand-pointer"></i>
+                        </div>
+                        <h3>Touch Controls</h3>
+                        <p>Intuitive touch interface lets you swipe through photos, adjust settings, and control playback with simple gestures.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Video Playback</h3>
+                        <p>Display not just photos but also your favorite videos and memories in stunning HD quality with smooth playback.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Preview Section -->
+    <section id="app" class="app-preview">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Companion App</h2>
+                    <p class="section-subtitle">Control your FrameFlow from anywhere with our intuitive mobile app</p>
+                    <ul class="app-features">
+                        <li><i class="fas fa-check text-primary me-2"></i>Upload photos instantly from your phone</li>
+                        <li><i class="fas fa-check text-primary me-2"></i>Create custom slideshows and playlists</li>
+                        <li><i class="fas fa-check text-primary me-2"></i>Schedule when photos appear</li>
+                        <li><i class="fas fa-check text-primary me-2"></i>Control multiple frames from one app</li>
+                        <li><i class="fas fa-check text-primary me-2"></i>Share access with family members</li>
+                    </ul>
+                    <div class="app-buttons">
+                        <a href="#" class="btn btn-outline-primary me-3">
+                            <i class="fab fa-apple me-2"></i>Download for iOS
+                        </a>
+                        <a href="#" class="btn btn-outline-primary">
+                            <i class="fab fa-google-play me-2"></i>Download for Android
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="app-mockup">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="FrameFlow mobile app interface" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Your Memories, Beautifully Displayed</h2>
+                    <p class="section-subtitle">See how FrameFlow brings your photos to life</p>
+                </div>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="Family portrait display" class="img-fluid rounded">
+                        <div class="gallery-overlay">
+                            <h4>Family Portraits</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="Landscape photography display" class="img-fluid rounded">
+                        <div class="gallery-overlay">
+                            <h4>Landscapes</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="Travel memories display" class="img-fluid rounded">
+                        <div class="gallery-overlay">
+                            <h4>Travel Memories</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section -->
+    <section id="specs" class="specs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Technical Specifications</h2>
+                    <p class="section-subtitle">Premium quality meets smart technology</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="spec-card text-center">
+                        <div class="spec-icon">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                        <h4>Size</h4>
+                        <p>10.1" Display<br>1920 x 1200 Resolution</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="spec-card text-center">
+                        <div class="spec-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h4>Connectivity</h4>
+                        <p>Wi-Fi 6<br>Bluetooth 5.0</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="spec-card text-center">
+                        <div class="spec-icon">
+                            <i class="fas fa-battery-full"></i>
+                        </div>
+                        <h4>Power</h4>
+                        <p>USB-C Charging<br>8-hour battery life</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="spec-card text-center">
+                        <div class="spec-icon">
+                            <i class="fas fa-memory"></i>
+                        </div>
+                        <h4>Storage</h4>
+                        <p>32GB Internal<br>Unlimited Cloud</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="buy" class="buy">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Get Your FrameFlow Today</h2>
+                    <p class="section-subtitle">Join thousands of families who have transformed their homes with FrameFlow</p>
+                    <div class="pricing-card">
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">299</span>
+                        </div>
+                        <p class="price-note">Free shipping • 30-day return policy</p>
+                        <button class="btn btn-primary btn-lg buy-btn">
+                            <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                        </button>
+                        <div class="payment-options mt-3">
+                            <small class="text-muted">Secure payment with</small>
+                            <div class="payment-icons mt-2">
+                                <i class="fab fa-cc-visa me-2"></i>
+                                <i class="fab fa-cc-mastercard me-2"></i>
+                                <i class="fab fa-cc-paypal me-2"></i>
+                                <i class="fab fa-apple-pay"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Setup Guide</a></li>
+                        <li><a href="#">Troubleshooting</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Shop</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">FrameFlow Pro</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Extended Warranty</a></li>
+                        <li><a href="#">Bulk Orders</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 FrameFlow. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
